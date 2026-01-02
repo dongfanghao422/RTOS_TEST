@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "adc.h": "c",
+        "fft.h": "c",
+        "usart.h": "c",
+        "sys.h": "c",
+        "freertos.h": "c",
+        "freertosconfig.h": "c",
+        "app.h": "c"
+    }
+}
